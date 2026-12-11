@@ -19,15 +19,15 @@ Queuing are the most frequently encountered problems in everyday life. For examp
 1. Traffic intensity $\rho = \frac{\lambda}{c\mu}$
 2. Average number of objects in the queue
 
-   $$
+   ```math
    L_q = \frac{1}{c!}\frac{1}{c}\left(\frac{\lambda}{\mu}\right)^{c+1}\frac{1}{(1-\rho)^2}P_0
-   $$
+   ```
 
    where
 
-   $$
+   ```math
    P_0 = \left[\sum_{n=0}^{c-1}\frac{1}{n!}\left(\frac{\lambda}{\mu}\right)^n + \frac{1}{c!}\left(\frac{\lambda}{\mu}\right)^c\frac{1}{1-\rho}\right]^{-1}
-   $$
+   ```
 
 3. Average number of objects in the system $L_s = L_q + \frac{\lambda}{\mu}$
 4. Average waiting time in the system $W_s = \frac{L_s}{\lambda}$
