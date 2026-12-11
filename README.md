@@ -71,25 +71,6 @@ print("----------------------------------------------------------")
 
 ## Output
 
-```text
-Enter the mean inter arrival time of objects from Feeder (in secs): 10
-Enter the mean  inter service time of Lathe Machine (in secs) : 1
-Enter the Additional time taken for the Robot (in secs) : 7
-Number of service centre : 2
-----------------------------------------------------------
-Multiple Server with Infinite Capacity - (M/M/c):(oo/FIFO)
-----------------------------------------------------------
-The mean arrival rate per second : 0.10
-The mean service rate per second : 0.12
-Average number of objects in the system : 0.95
-Average number of objects in the conveyor :  0.15
-Average waiting time of an object in the system : 9.52 secs
-Average waiting time of an object in the conveyor : 1.52 secs
-Probability that the system is busy : 0.40
-Probability that the system is empty : 0.60
-----------------------------------------------------------
-```
-
 ![Output](output.png)
 
 ## Result
