@@ -90,7 +90,7 @@ Probability that the system is empty : 0.60
 ----------------------------------------------------------
 ```
 
-<!-- Paste output screenshot here if needed -->
+![Output](output.png)
 
 ## Result
 
